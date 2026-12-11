@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [US and UK Contract Award Winners by Company](https://apify.com/mambalabs/public-award-monitor) actor on Apify.
 
+![US and UK Contract Award Winners by Company output sample](docs/screenshots/public-award-monitor.png)
+
 Pick a register and a time window. It returns the companies that won public work in that window, one flat row per winning company, with award count, total value, the latest awarding body plus every distinct awarding body behind the winner's awards (`awarding_bodies`, `awarding_bodies_count`), award date, and a resolved company domain.
 
 ## Install
